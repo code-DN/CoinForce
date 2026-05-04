@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200" width="800" height="200">
+  <defs>
+    <style>
+      /* Fetching the 500 (Medium) weight */
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@500&amp;display=swap');
+      
+      /* Default to Dark Mode (Light Text/Logo) */
+      .theme-fill {
+        fill: #F9FAFB; 
+      }
+      
+      .text {
+        font-family: 'Inter', system-ui, -apple-system, sans-serif;
+        font-size: 80px;
+        font-weight: 500; 
+        letter-spacing: -2px;
+      }
+
+      /* Switch to Light Mode (Dark Text/Logo) only if system prefers light */
+      @media (prefers-color-scheme: light) {
+        .theme-fill {
+          fill: #111827; 
+        }
+      }
+    </style>
+  </defs>
+  
+  <!-- Logo Mark -->
+  <g transform="translate(50, 50)" class="theme-fill">
+    <path d="M 6 0 L 100 0 L 100 94 L 70 64 L 70 30 L 36 30 Z" />
+    <path d="M 0 6 L 30 36 L 30 70 L 64 70 L 94 100 L 0 100 Z" />
+  </g>
+  
+  <!-- Text -->
+  <text x="180" y="128" class="text theme-fill">Coinview</text>
+</svg>
